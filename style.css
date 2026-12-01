@@ -803,3 +803,29 @@ body.inner footer {
   }
   .job-main { padding: 18px; }
 }
+
+
+/* ---------- Fixed footer (stays at the bottom on every page) ---------- */
+footer,
+body.inner footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 55;                 /* navbar (60) ke neeche, page change screen (100) ke neeche */
+  margin-top: 0;
+  background: var(--navy);
+  color: #a9bdd1;
+  text-align: center;
+  font-size: 0.95rem;
+  padding: 12px 0 calc(12px + env(safe-area-inset-bottom, 0px));
+  border-top: 2px solid var(--teal);
+  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.25);
+}
+footer .wrap { padding-top: 0; padding-bottom: 0; }
+
+/* footer ke peeche content na chhup jaye */
+body { padding-bottom: 64px; }
+
+/* "Back to top" button footer ke upar rahe */
+.back-top { bottom: 76px; }
